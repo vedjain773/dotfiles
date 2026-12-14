@@ -1,9 +1,9 @@
-/* Wofi Light Theme - Boxy Paper & Ember */
+/* Wofi Monochrome Theme */
 
 window {
     margin: 0px;
-    border: 1px solid #1E222A;
-    background-color: #FFFFFF;
+    border: 1px solid #1c1d21;
+    background-color: #e7e7e7;
     font-family: "JetBrainsMono Nerd Font", monospace;
     font-size: 14px;
     /* Forces the sharp, square edges */
@@ -18,16 +18,16 @@ window {
 
 #input {
     margin: 5px;
-    border: 1px solid #6B7280;
+    border: 1px solid #1c1d21;
     /* Flat rectangle look */
     border-radius: 0px; 
     padding: 6px;
-    background-color: #F5F6F7;
-    color: #1E222A;
+    background-color: #e7e7e7;
+    color: #1c1d21;
 }
 
 #input:focus {
-    border: 1px solid #FF5F00;
+    border: 1px solid #1c1d21;
     outline: none;
 }
 
@@ -45,7 +45,7 @@ window {
 #text {
     margin: 5px;
     border: none;
-    color: #1E222A;
+    color: #1c1d21;
 }
 
 /* Inactive list items */
@@ -56,11 +56,11 @@ window {
 
 /* Focused/Selected boxy list item */
 #entry:selected {
-    background-color: #FF5F00;
+    background-color: #1c1d21;
     border-radius: 0px;
 }
 
 #entry:selected #text {
-    color: #FFFFFF;
+    color: #e7e7e7;
     font-weight: bold;
 }

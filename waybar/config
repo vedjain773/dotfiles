@@ -1,5 +1,5 @@
 {
-    "height": 30,
+    "height": 27,
     "margin-top": 5,
     "margin-left": 5,
     "margin-right": 5,
@@ -34,10 +34,6 @@
     "sway/workspaces": {
         "disable-scroll": true,
         "all-outputs": true,
-        "format": "{icon}",
-        "format-icons": {
-            "focused": "",
-            "default": ""        
-        }
+        "format": "{name}"
     }
 }

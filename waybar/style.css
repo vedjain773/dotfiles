@@ -1,8 +1,7 @@
-@define-color bg-snow #FFFFFF;
-@define-color bg-paper #F5F6F7;
-@define-color orange #FF5F00;
-@define-color ink #1E222A;
-@define-color slate #6B7280;
+@define-color bg #e7e7e7;
+@define-color fg #1c1d21;
+@define-color accent #1c1d21;
+@define-color muted #1c1d21;
 
 * {
   font-family: "JetBrains Mono Nerd Font", monospace;
@@ -13,9 +12,9 @@
 }
 
 window#waybar {
-  background: @bg-snow;   
-  border: 1px solid @ink; 
-  color: @ink;
+  background: @bg;   
+  border: 1px solid @fg; 
+  color: @fg;
 }
 
 #workspaces {
@@ -25,34 +24,34 @@ window#waybar {
 #workspaces button {
   padding: 0 6px;
   background: transparent;
-  color: @orange;
+  color: @accent;
   font-size: 14px;
   min-width: 0;
   transition: all 0.15s ease;
 }
 
 #workspaces button.active {
-  color: @orange;
+  color: @accent;
 }
 
 #workspaces button.occupied {
-  color: @ink;
+  color: @fg;
 }
 
 #workspaces button:hover {
-  color: @slate;
+  color: @muted;
   background: transparent;
 }
 
 #clock {
   letter-spacing: 0.08em;
-  color: @ink; 
+  color: @fg; 
   font-weight: 400;
 }
 
 #battery,
 #network {
-  border-left: 1px solid @ink;
+  border-left: 1px solid @fg;
   padding: 0 10px;
-  color: @ink;
+  color: @fg;
 }

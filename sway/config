@@ -6,21 +6,23 @@
 font pango:JetBrains Mono Nerd Font 10
 
 default_border pixel 1
-titlebar_padding 10
+titlebar_padding 5
+titlebar_border_thickness 1
 
-# Define Light Theme Color Variables
-set $orange      #FF5F00
-set $cyan        #007ACC
-set $paper       #F5F6F7
-set $snow        #FFFFFF
-set $ink         #1E222A
-set $slate       #6B7280
+# Define Monochrome Color Variables
+set $white       #e7e7e7
+set $black       #000000
+set $dark        #1c1d21
 
 # Window Class         Border       Background   Text         Indicator    Child Border
-client.focused         $orange      $orange      $snow        $cyan        $orange
-client.focused_inactive $paper       $paper       $slate       $paper       $paper
-client.unfocused       $snow        $snow        $slate       $snow        $snow
-client.urgent          #D32F2F      #D32F2F      $snow        #D32F2F      #D32F2F
+client.focused         $black       $white       $dark        $black       $black
+client.focused_inactive $black      $white       $dark        $black       $black
+client.unfocused       $black       $white       $dark        $black       $black
+client.urgent          $black       $white       $dark        $black       $black
+
+# Prefix the focused window title with a dot (● / ■) instead of recoloring the
+# whole title bar background.
+exec ~/dotfiles/sway/focus-indicator.py
 ### Variables
 #
 # Logo key. Use Mod1 for Alt.
@@ -38,7 +40,7 @@ set $menu wofi --show drun
 ### Output configuration
 #
 # Default wallpaper (more resolutions are available in /usr/share/backgrounds/sway/)
-output * bg /home/ved/Pictures/walls/36.png fit
+output * bg /home/ved/Pictures/walls/firewatch.jpg fill 
 #
 # Example configuration:
 #
